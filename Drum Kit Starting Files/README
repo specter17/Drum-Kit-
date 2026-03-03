@@ -1,0 +1,61 @@
+🥁 Drum Kit – JavaScript DOM Project
+📌 Project Overview
+
+This is a simple and interactive Drum Kit Web App built using HTML, CSS, and JavaScript.
+The project focuses on learning and implementing DOM manipulation, event listeners, and keyboard interactions.
+Users can play different drum sounds either by:
+Clicking on the drum buttons 🖱️
+Pressing the corresponding keys on the keyboard ⌨️
+
+🚀 Features
+
+🎵 Plays different drum sounds
+
+🖱️ Click-based interaction
+
+⌨️ Keyboard key detection
+
+✨ Button press animation effect
+
+🎨 Styled with custom CSS
+
+🔊 Audio integration using JavaScript
+
+🛠️ Technologies Used
+
+1.HTML5
+2.CSS3
+3.JavaScript (DOM Manipulation)
+
+📂 Project Structure
+Drum-Kit/
+│
+├── index.html
+├── styles.css
+├── index.js
+├── sounds/
+└── images/
+
+
+🧠 Concepts Practiced
+
+document.querySelectorAll()
+addEventListener()
+Event handling (click & keypress)
+Switch statements
+Audio object in JavaScript
+DOM class manipulation
+setTimeout() for animations
+
+🎮 How to Use
+
+Open index.html in your browser.
+Click any drum button
+OR
+Press keys: w, a, s, d, j, k, l
+Enjoy the sound & animation 🎵🔥
+
+
+🙌 Author
+
+Nikhilesh Sarode
